@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>index.html</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4oz Cafe & Lounge - Riyadh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'espresso-black': '#1a1a1a',
+                        'caramel-gold': '#d4af37',
+                        'warm-wood': '#8b4513',
+                    },
+                    fontFamily: {
+                        'serif': ['Times New Roman', 'serif'],
+                        'sans': ['Helvetica', 'Arial', 'sans-serif'],
+                        'arabic': ['Amiri', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'sans';
+        }
+        h1, h2, h3 {
+            font-family: 'serif';
+        }
+        .arabic {
+            font-family: 'arabic';
+            direction: rtl;
+        }
+        .image-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .image-hover:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-espresso-black text-white">
+    <!-- Header Navigation -->
+    <header class="bg-espresso-black fixed top-0 w-full z-50 shadow-lg">
+        <nav class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-caramel-gold">4oz Cafe & Lounge | فور اونس كافيه</h1>
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#hero" class="text-white hover:text-caramel-gold transition duration-300">Home | الرئيسية</a></li>
+                <li><a href="#menu" class="text-white hover:text-caramel-gold transition duration-300">Menu | القائمة</a></li>
+                <li><a href="#art" class="text-white hover:text-caramel-gold transition duration-300">Art | الفن</a></li>
+                <li><a href="#contact" class="text-white hover:text-caramel-gold transition duration-300">Contact | التواصل</a></li>
+            </ul>
+            <button class="md:hidden text-white" onclick="toggleMenu()">☰</button>
+        </nav>
+        <ul id="mobile-menu" class="md:hidden bg-espresso-black px-4 py-4 hidden">
+            <li><a href="#hero" class="block text-white hover:text-caramel-gold py-2 transition duration-300">Home | الرئيسية</a></li>
+            <li><a href="#menu" class="block text-white hover:text-caramel-gold py-2 transition duration-300">Menu | القائمة</a></li>
+            <li><a href="#art" class="block text-white hover:text-caramel-gold py-2 transition duration-300">Art | الفن</a></li>
+            <li><a href="#contact" class="block text-white hover:text-caramel-gold py-2 transition duration-300">Contact | التواصل</a></li>
+        </ul>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative h-screen flex items-center justify-center bg-cover bg-center pt-16" style="background-image: url('https://images.unsplash.com/photo-1559496417-e7f25cb247f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="absolute inset-0 bg-espresso-black bg-opacity-50"></div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-bold text-caramel-gold mb-4">4oz Cafe & Lounge</h1>
+            <h1 class="text-4xl md:text-6xl font-bold text-caramel-gold mb-4 arabic">فور اونس كافيه</h1>
+            <p class="text-xl md:text-2xl mb-8">The Intersection of Art & Caffeine</p>
+            <p class="text-xl md:text-2xl mb-8 arabic">تقاطع الفن والكافيين</p>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto">Experience Riyadh's finest specialty coffee and signature desserts in an artistic atmosphere.</p>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto arabic">استمتع بأفضل القهوة المختصة والحلويات المميزة في أجواء فنية في الرياض.</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 px-4 bg-warm-wood">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-caramel-gold text-center mb-12">Our Menu | قائمتنا</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Hot Drinks -->
+                <div class="bg-espresso-black p-6 rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+                    <h3 class="text-2xl font-bold text-caramel-gold mb-4">Hot Drinks | المشروبات الساخنة</h3>
+                    <ul class="space-y-4 text-white">
+                        <li>Espresso - 10 SAR | إسبريسو - 10 ريال</li>
+                        <li>Americano - 10 SAR | أمريكانو - 10 ريال</li>
+                        <li>Cortado - 12 SAR | كورتادو - 12 ريال</li>
+                        <li>Cappuccino - 14 SAR | كابتشينو - 14 ريال</li>
+                        <li>Flat White - 13 SAR | فلات وايت - 13 ريال</li>
+                        <li>Latte - 14 SAR | لاتيه - 14 ريال</li>
+                        <li>V60 - 16 SAR | في60 - 16 ريال</li>
+                        <li>Chemex - 16 SAR | كيميكس - 16 ريال</li>
+                        <li>Syphon - 20 SAR | سيفون - 20 ريال</li>
+                        <li>Spanish Latte - 16 SAR | لاتيه إسباني - 16 ريال</li>
+                        <li>Tea - 6 SAR | شاي - 6 ريال</li>
+                    </ul>
+                </div>
+                <!-- Cold Drinks -->
+                <div class="bg-espresso-black p-6 rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+                    <h3 class="text-2xl font-bold text-caramel-gold mb-4">Cold Drinks | المشروبات الباردة</h3>
+                    <ul class="space-y-4 text-white">
+                        <li>Cold Brew - 20 SAR | كولد برو - 20 ريال</li>
+                        <li>Iced Spanish Latte - 20 SAR | لاتيه إسباني مثلج - 20 ريال</li>
+                        <li>Iced Americano - 13 SAR | أمريكانو مثلج - 13 ريال</li>
+                        <li>Signature - 23 SAR | توقيع - 23 ريال</li>
+                        <li>Special - 18 SAR | خاص - 18 ريال</li>
+                        <li>White Mocha - 21 SAR | وايت موكا - 21 ريال</li>
+                        <li>Mojito - 17 SAR | موجيتو - 17 ريال</li>
+                        <li>Iced Latte - 17 SAR | لاتيه مثلج - 17 ريال</li>
+                        <li>Pistachio Latte - 21 SAR | لاتيه الفستق - 21 ريال</li>
+                    </ul>
+                </div>
+                <!-- Signature Sweets -->
+                <div class="bg-espresso-black p-6 rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+                    <h3 class="text-2xl font-bold text-caramel-gold mb-4">Signature Sweets | الحلويات المميزة</h3>
+                    <ul class="space-y-4 text-white">
+                        <li>Caramel Brownie Cheesecake | تشيز كيك براوني بالكراميل</li>
+                    </ul>
+                    <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Caramel Brownie Cheesecake" class="mt-4 rounded-lg image-hover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artistic Section -->
+    <section id="art" class="py-16 px-4 bg-espresso-black">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-4xl font-bold text-caramel-gold mb-12">Art & Lounge | الفن واللونج</h2>
+            <p class="text-lg text-white mb-8">Immerse yourself in our artistic urban space featuring stunning wall murals, including the iconic woman with a leopard hat, modern seating, and a professional espresso bar with industrial lighting.</p>
+            <p class="text-lg text-white mb-8 arabic">انغمس في مساحاتنا الفنية الحضرية مع اللوحات الجدارية الرائعة، بما في ذلك المرأة الأيقونية مع قبعة النمر، والمقاعد الحديثة، وبار الإسبريسو المهني مع الإضاءة الصناعية.</p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <img src="https://i.ibb.co/93vTcrS4/Whats-App-Image-2026-02-11-at-5-18-52-PM.jpg" alt="Cafe Photo 1" class="rounded-lg shadow-lg image-hover">
+                <img src="https://i.ibb.co/vvXKxRtx/Whats-App-Image-2026-02-11-at-5-18-53-PM.jpg" alt="Cafe Photo 2" class="rounded-lg shadow-lg image-hover">
+                <img src="https://i.ibb.co/YBmmrwj5/Whats-App-Image-2026-02-11-at-5-18-53-PM-1.jpg" alt="Cafe Photo 3" class="rounded-lg shadow-lg image-hover">
+                <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Mural" class="rounded-lg shadow-lg image-hover">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Seating" class="rounded-lg shadow-lg image-hover">
+                <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Espresso Bar" class="rounded-lg shadow-lg image-hover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Info Section -->
+    <section id="contact" class="py-16 px-4 bg-warm-wood">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-4xl font-bold text-caramel-gold mb-12">Contact & Info | التواصل والمعلومات</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="text-white">
+                    <h3 class="text-2xl font-bold text-caramel-gold mb-4">Location | الموقع</h3>
+                    <p>Salem Ibn Maqel, Al Nakheel, Riyadh</p>
+                    <p class="arabic">سالم بن معقل، النخيل، الرياض</p>
+                    <h3 class="text-2xl font-bold text-caramel-gold mb-4 mt-8">Phone | الهاتف</h3>
+                    <p>+966 54 627 2031</p>
+                </div>
+                <div class="text-white">
+                    <h3 class="text-2xl font-bold text-caramel-gold mb-4">Hours | ساعات العمل</h3>
+                    <p>Open daily until 3:00 AM | مفتوح يومياً حتى 3:00 صباحاً</p>
+                    <h3 class="text-2xl font-bold text-caramel-gold mb-4 mt-8">Instagram | إنستغرام</h3>
+                    <p><a href="https://instagram.com/4ouncecafe" class="text-caramel-gold hover:underline">@4ouncecafe</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with Maps Link -->
+    <footer class="py-8 px-4 bg-espresso-black text-center">
+        <a href="https://www.google.com/maps/place/4oz+Cafe+%26+Loung" class="bg-caramel-gold text-espresso-black px-6 py-3 rounded-lg font-bold hover:bg-warm-wood transition duration-300">View Photos on Google Maps | عرض الصور على خرائط جوجل</a>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
